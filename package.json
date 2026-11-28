@@ -1,0 +1,21 @@
+{
+  "name": "panel-futbol-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel de resultados y tabla de posiciones para un torneo de fútbol aficionado, hecho con React.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/utils/standings.test.js"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.4.0"
+  }
+}
