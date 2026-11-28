@@ -19,7 +19,7 @@ Requisitos: [Node.js](https://nodejs.org/) 20 o superior.
 
 ```bash
 git clone <url-del-repositorio>
-cd panel-futbol-react
+cd  ("nombre de la carbeta")
 npm install
 npm run dev
 ```
